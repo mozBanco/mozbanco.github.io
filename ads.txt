@@ -1,1 +1,5 @@
 
+# ads.txt - MS ADS Network seller lines for publisher 2915
+# Keep your existing lines (Google AdSense etc.) and add these lines to the same file.
+
+msadsnetwork.com, pub-2915, DIRECT
